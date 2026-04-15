@@ -21,7 +21,7 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
 @Service
-public final class AppointmentSerivce {
+public final class AppointmentSerivce {  
 
     @Autowired
     private UserRepo userRepo;
@@ -115,7 +115,7 @@ public final class AppointmentSerivce {
             throw new SlotAlreadyBookedException("Slot already booked");
         }
 
-        appointment.setPatientName(dto.getPatientName());
+        appointment.setPatientName(dto.getPatientName()); 
         appointment.setDoctorName(dto.getDoctorName());
         appointment.setDate(dto.getDate());
         appointment.setTime(dto.getTime());
